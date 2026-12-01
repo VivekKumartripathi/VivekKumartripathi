@@ -1,33 +1,127 @@
-<h1 align="center">Hi 👋, I'm Vivek Kumar</h1>
-<h3 align="center">A Passionate Frontend Developer from India.<br /><br />
-</h3>
+# 👋 Hi, I'm Vivek Kumar
 
-- 🔭 I’m currently working with **the Frontend to build web applications and ML for Data Analytics**
-- 🌱 I’m currently Working on  React, Angular and Typescript
-- 👯 I’m looking to collaborate on Web and ML Projects
-- 📫 How to reach me **vivektripaathy@gmail.com**
+### Software Developer | API  & HubSpot CRM Integration | Data Engineering | Applied AI
 
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
- <a href="https://reactjs.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> 
- <a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
- <a href="https://www.cprogramming.com/" target="_blank"> 
- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
- <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>  <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>  <a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a></p>
-
-![Vivek Kumar's github stats](https://github-readme-stats.vercel.app/api?username=Vivekkumartripathi&show_icons=true&hide_border=true&theme=github_dark)
-![Profile Views](https://komarev.com/ghpvc/?username=Vivekkumartripathi&color=green)
- <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Vivek's Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vivekkumartripathi&layout=compact&theme=github_dark&hide_border=true" /></a>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vivekkumartripathi&" alt="vivekkumartripathi" /></p>
-<br/>
 <p align="center">
-<a href="https://www.linkedin.com/in/vivektripathi20/"><img alt="LinkedIn" title="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href=" "><img alt="Twitter" title="Twitter" src="https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/></a>
-<a href="mailto:vivektripaathy@gmail.com"><img alt="Gmail" title="Mail" src="https://img.shields.io/badge/-Gmail-F0F6FC?style=for-the-badge&logo=gmail&logoColor=#EA4335"/></a>
-<a href="https://www.hackerrank.com/vivektripaathy"><img src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" alt="Hackerrank" title="Hackerrank"></a>
- </p>
+  <a href="https://vivektripathi.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/vivektripathi20/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
 
+---
 
-<br/>
+### 🚀 About Me
+
+I'm a Software Developer passionate about building scalable backend systems, RESTful APIs, enterprise applications, and data integration solutions.
+
+- 🔭 Working with **C#, .NET, ASP.NET Core, and REST APIs**.
+- ⚙️ Interested in API integrations, microservices, and distributed systems.
+- ☁️ Exploring AWS S3, Snowflake, Python, and FastAPI.
+- 🤖 Exploring AI, LLMs, MCP, and enterprise automation.
+- 💻 Experienced with SQL Server, Entity Framework Core, Dapper, Redis, and React.
+- 🏆 1st Place – SIGFEST'23 AI/ML Competition.
+- 🎓 B.Tech CSE – SRM Institute of Science and Technology | CGPA: 9.29/10.
+- 📫 Email: **[vivektripaathy@gmail.com](mailto:vivektripaathy@gmail.com)**
+
+---
+
+### 🛠️ Languages and Technologies
+
+**Backend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,py,nodejs" alt="Backend Technologies" />
+</p>
+
+**Frontend Development**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,angular,nextjs,ts,js,html,css,bootstrap" alt="Frontend Technologies" />
+</p>
+
+**Databases & Data Engineering**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite" alt="Database Technologies" />
+</p>
+
+**Cloud, DevOps & Tools**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,postman,vscode,linux" alt="Cloud and Development Tools" />
+</p>
+
+**AI & Machine Learning**
+
+- OpenAI GPT APIs, Claude, MCP / FastMCP
+- RAG, LLM Integrations, Prompt Engineering
+- TensorFlow, PyTorch, Keras, Scikit-learn
+- NumPy, Pandas, OpenCV, Matplotlib
+
+**Additional Technologies**
+
+- Entity Framework Core, Dapper, LINQ
+- REST APIs, Webhooks, OAuth, JWT
+- HubSpot CRM, BullMQ, Snowflake
+- AWS S3, Parquet, SFTP
+- xUnit, Swagger, Azure DevOps, CI/CD
+
+---
+
+### 🌟 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| Multi-tenant HubSpot CRM Integration | Synchronization of parent-child CRM objects with tenant-specific authentication and queues. | C#, ASP.NET Core, HubSpot, Redis |
+| Parquet Data Lake | Data ingestion and transformation pipelines into AWS S3 and Snowflake. | Python, FastAPI, AWS S3, Snowflake |
+| Claude + MCP Integration | Enterprise data access through custom MCP tools and LLM workflows. | Python, Claude, FastMCP, OpenAI |
+| FinanceDashboard Excel Add-in | Excel add-in for financial dashboards, KPIs, and worksheet functions with automated tests. | C#, .NET, Excel-DNA, xUnit |
+| Emotion-Aware Music Chatbot | Facial emotion recognition and music recommendations with 92% model accuracy. | Python, TensorFlow, OpenCV |
+| Li-ion Battery Life Prediction | Machine learning models for battery degradation and lifecycle prediction. | Python, Scikit-learn, ANN |
+
+---
+
+### 🏆 Achievements
+
+- 🥇 **1st Place – SIGFEST'23 AI/ML Competition**, MUJ ACM.
+- 🎯 Achieved **92% accuracy** in an emotion-recognition project.
+- 🔗 Integrated **30+ APIs** into CRM workflows.
+- 🧪 Created an automated test suite with **30 xUnit tests**.
+- 🎓 Graduated with a **9.29/10 CGPA**.
+
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=Vivekkumartripathi&show_icons=true&theme=github_dark&hide_border=true&refresh=2" alt="GitHub Stats" />
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Vivekkumartripathi&layout=compact&theme=github_dark&hide_border=true&refresh=2" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Vivekkumartripathi&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
+
+### 🤝 Let's Connect
+
+<p align="center">
+  <a href="https://vivektripathi.netlify.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/vivektripathi20/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vivektripaathy@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/Vivekkumartripathi" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
